@@ -71,17 +71,6 @@ pip install -r requirements.txt
 uvicorn api_mock:app --reload
 ```
 
-## 📸 Screenshots
-
-### Page d'accueil
-![Accueil](screenshots/home.png)
-
-### Page Profil
-![Profil](screenshots/profile.png)
-
-### Chatbot
-![Chatbot](screenshots/chatbot.png)
-
 ## 👤 Auteur
 
 **Chayma ELFATHAOUI**
